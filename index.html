@@ -2,8 +2,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CareStation</title>
-<style>body{font:17px -apple-system,system-ui,sans-serif;max-width:32em;margin:4em auto;padding:0 1em}a.btn{display:block;padding:1em;background:#007aff;color:#fff;text-align:center;border-radius:12px;text-decoration:none;font-weight:600}</style>
+<style>body{font:17px -apple-system,system-ui,sans-serif;max-width:32em;margin:4em auto;padding:0 1em}a.btn{display:block;padding:1em;background:#007aff;color:#fff;text-align:center;border-radius:12px;text-decoration:none;font-weight:600}a.btn.alt{background:#555}#thanks{display:none;padding:1em;background:#e6f4ea;border-radius:12px}</style>
 <h1>CareStation</h1>
+<p id="thanks">Device ID sent — Derek will add it to the next build. You can delete the profile under Settings → General → VPN &amp; Device Management.</p>
 <p><a class="btn" href="itms-services://?action=download-manifest&amp;url=https://github.com/derek-roberson/carestation-releases/releases/latest/download/manifest.plist">Install on iPhone / iPad</a></p>
-<p>Open this page in Safari on a registered device. If the install fails, tell Derek the device's UDID so it can be added to the profile.</p>
+<p>Open this page in Safari on a registered device.</p>
+<p>Not registered yet (install fails with "unable to install")? Send your device ID first — one tap, then Settings → Profile Downloaded → Install:</p>
+<p><a class="btn alt" href="https://udid.east-blue.org/enroll.mobileconfig">Send device ID</a></p>
 <p><a href="https://github.com/derek-roberson/carestation-releases/releases/latest">Mac app &amp; all releases</a></p>
+<script>if(location.search.includes('enrolled=1'))document.getElementById('thanks').style.display='block'</script>
